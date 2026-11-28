@@ -9,6 +9,6 @@ and of course,no external dependencies
 
 # buy me a coffee
 
-btc:bc1qhmhkz3jqqn86cp0e5ecejajenk76xrhs7lv4rj
+(btc)bc1qhmhkz3jqqn86cp0e5ecejajenk76xrhs7lv4rj
 
 
