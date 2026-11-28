@@ -2,9 +2,9 @@
   <img src="assets/banner.png" alt="fs0xy obfuscator banner" width="100%">
 </p>
 
-# fs0xy obfuscator
 # Fs0xy Obfuscator
 
-A lightweight Python code obfuscator with a dark crimson-black `tkinter` GUI, two-pass AST symbol mapping, and multiple string encoding modes.
+a lightweight code obfuscator for python with a dark and red `tkinter` theme with multiple string encoding modes
+and of course,no external dependencies
 
 
