@@ -4,7 +4,7 @@
 
 # Fs0xy Obfuscator
 
-A lightweight code obfuscator for python with a dark and red `tkinter` theme with multiple string encoding modes
+A lightweight code obfuscator for python with a black and red `tkinter` theme with multiple string encoding modes
 
 This project is 100% free and open source(of course) and does not contain backdoor or malware
 
